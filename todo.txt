@@ -1,0 +1,188 @@
+ALPONA THREADS - MERN BACKEND TODO LIST
+
+---
+
+## 🔧 INITIAL SETUP
+
+1. Create project root folder (alpona-threads-server)
+2. Create server folder
+3. Navigate to server → npm init -y
+4. Install core dependencies:
+   npm i express mongoose cors dotenv bcryptjs jsonwebtoken multer cloudinary helmet morgan stripe nodemailer express-async-handler
+5. Install dev dependency:
+   npm i nodemon --save-dev
+6. Create basic folder structure:
+
+   * config/
+   * controllers/
+   * models/
+   * routes/
+   * middleware/
+   * utils/
+   * uploads/
+7. Create server.js / app.js
+8. Setup Express server
+9. Setup environment variables (.env)
+10. Setup MongoDB connection
+
+---
+
+## 🧱 DATABASE DESIGN (MONGODB)
+
+11. Create User Schema (Admin, Customer, Seller)
+12. Add roles: admin, user, vendor
+13. Create Product Schema (title, price, category, images, stock, etc.)
+14. Create Category Schema
+15. Create Order Schema
+16. Create Cart Schema
+17. Create Review Schema
+18. Add timestamps to all schemas
+19. Setup relationships (User ↔ Order, Product ↔ Review)
+
+---
+
+## 🔐 AUTHENTICATION & AUTHORIZATION
+
+20. Register API (user signup)
+21. Login API (JWT token generation)
+22. Password hashing (bcrypt)
+23. Create auth middleware (verify token)
+24. Role-based middleware (admin/vendor/user)
+25. Logout system (token handling)
+26. Protected routes setup
+
+---
+
+## 👩‍💼 MULTI-ROLE SYSTEM
+
+27. Admin dashboard APIs
+28. Vendor/Seller product management APIs
+29. User profile management
+30. Role-based access control (RBAC)
+31. Approve/reject vendor accounts (admin)
+
+---
+
+## 🛍️ PRODUCT MANAGEMENT
+
+32. Add product API
+33. Update product API
+34. Delete product API
+35. Get all products API (pagination + filter)
+36. Get single product details
+37. Category-wise product filtering
+38. Search products (by name, price, category)
+
+---
+
+## 🖼️ IMAGE UPLOAD (CLOUDINARY)
+
+39. Setup Cloudinary config
+40. Upload single image API
+41. Upload multiple images
+42. Delete image from Cloudinary
+43. Attach image URLs to product
+
+---
+
+## 🛒 CART SYSTEM
+
+44. Add to cart API
+45. Remove from cart API
+46. Update cart quantity
+47. Get user cart
+48. Clear cart
+
+---
+
+## 📦 ORDER MANAGEMENT
+
+49. Create order API
+50. Order calculation (total, shipping, discount)
+51. Order status (pending, shipped, delivered)
+52. User order history
+53. Admin all orders view
+54. Update order status (admin/vendor)
+
+---
+
+## 💳 PAYMENT INTEGRATION
+
+55. Integrate Stripe payment
+56. Create payment intent API
+57. Handle payment success/failure
+58. Save payment info in order
+
+---
+
+## ⭐ REVIEW & RATING
+
+59. Add review API
+60. Update review API
+61. Delete review API
+62. Calculate average rating
+63. Show reviews per product
+
+---
+
+## 📧 EMAIL SYSTEM
+
+64. Setup Nodemailer
+65. Send registration email
+66. Send order confirmation email
+67. Send password reset email
+
+---
+
+## 🔒 SECURITY & BEST PRACTICES
+
+68. Use Helmet for security
+69. Use CORS properly
+70. Input validation (Joi/Validator)
+71. Error handling middleware
+72. Async error handler setup
+73. Rate limiting (optional)
+
+---
+
+## 📊 TESTING & DOCUMENTATION
+
+74. API testing using Postman
+75. Write API documentation
+76. Setup Swagger (optional)
+77. Debug & fix errors
+
+---
+
+## 🚀 DEPLOYMENT
+
+78. Prepare production build
+79. Setup environment variables in hosting
+80. Deploy backend (Render / Railway / VPS)
+81. Connect MongoDB Atlas
+82. Test live APIs
+
+---
+
+## 📌 BONUS FEATURES
+
+83. Wishlist system
+84. Coupon/Promo code system
+85. Flash sale / discount system
+86. Bangladesh shipping logic (district-based)
+87. Real-time updates (Socket.io optional)
+88. Admin analytics dashboard
+
+---
+
+## ✅ FINAL CHECK
+
+89. Code cleanup
+90. Optimize performance
+91. Secure APIs
+92. Final testing
+93. Ready for frontend integration
+
+---
+
+## END OF TODO
